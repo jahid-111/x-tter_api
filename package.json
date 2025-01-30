@@ -4,9 +4,9 @@
   "description": "x (Twitter) Clone Backend Data With MongoDB",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
+    "start": "node init && node index.js",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node index.js"
+    "dev": "node init && node index.js"
   },
   "author": "Jahid",
   "license": "ISC",
